@@ -35,7 +35,7 @@ I led **PL/CSQL**, CUBRID's own procedural language, from specification to relea
 
 These days I work on how the engine holds up when many transactions run at once. I find where it slows down or breaks its guarantees, and fix it, starting from a measurement or a reproduction.
 
-My academic roots are in **spatio-temporal databases and 3D GIS**.
+Before CUBRID, I researched **spatio-temporal databases and 3D GIS**: indoor space modelling on the OGC IndoorGML standard, and 3D geometry in GeoServer and GeoTools, which I presented at FOSS4G 2017. I'm still interested in how a database engine should store and index spatial data.
 
 ---
 
@@ -44,6 +44,15 @@ My academic roots are in **spatio-temporal databases and 3D GIS**.
 - 🏢 **CUBRID** — Database kernel engineer · contributor since 2018
 - 🎓 **Pusan National University** — Integrated M.S./Ph.D. program in Spatio-Temporal Databases & GIS (2015–2018, *coursework completed, degree not conferred*)
 - ✍️ Notes & write-ups on [hgryoo.dev](https://hgryoo.dev)
+
+---
+
+### 🧭 What I dig into
+
+- **Database internals** — query processing, transactions and MVCC, locking, storage and indexing
+- **Spatial data in databases** — 3D geometry, spatial indexing, OGC standards such as IndoorGML
+- **Systems performance** — lock contention, profiling, reproducible benchmarks
+- **Open-source engineering** — code review, test infrastructure, development process
 
 ---
 
