@@ -1,7 +1,7 @@
 <h1 align="center">Hi there, I'm Hyung-Gyu Ryoo 👋</h1>
 
 <p align="center">
-  <em>Database kernel developer at CUBRID · Spatial data nerd · Building things that store, search, and reason over data.</em>
+  <em>Database kernel engineer at CUBRID, building new capabilities into a mature relational engine and keeping it fast and correct under concurrency.</em>
 </p>
 
 <p align="center">
@@ -29,49 +29,30 @@
 
 ### 🧑‍💻 About me
 
-I'm a database kernel developer at **[CUBRID](https://github.com/CUBRID/cubrid)**, an open-source RDBMS, where I spend most of my time deep inside the storage and query engine. My academic roots are in **spatio-temporal databases and 3D GIS**, and I enjoy following how classic DBMS internals keep evolving as new workloads show up.
+I'm a database kernel engineer working on **[CUBRID](https://github.com/CUBRID/cubrid)**, an open-source relational DBMS. Over eight years, I've worked my way from query processing down to transactions and storage.
 
-I like problems that sit at the intersection of:
+I led **PL/CSQL**, CUBRID's own procedural language, from specification to release in 11.4. That meant adding a compiler to a mature engine and redesigning how stored routines run, across the database server and a separate PL server.
 
-- 🗄️ **DBMS internals** — storage, transactions, concurrency, query processing, indexing
-- 🧭 **Geo-spatial intelligence** — 3D GIS, indoor space modeling, spatio-temporal data
-- ⚙️ **Systems performance** — locking, parallelism, micro-architecture tuning, profiling
-- 🌱 **Open-source software** — community-driven engineering, reproducible benchmarks
+These days I work on how the engine holds up when many transactions run at once. I find where it slows down or breaks its guarantees, and fix it, starting from a measurement or a reproduction.
+
+My academic roots are in **spatio-temporal databases and 3D GIS**.
 
 ---
 
 ### 🎓 Background
 
-- 🏢 **CUBRID** — Database kernel developer · contributor since CUBRID 11
+- 🏢 **CUBRID** — Database kernel engineer · contributor since 2018
 - 🎓 **Pusan National University** — Integrated M.S./Ph.D. program in Spatio-Temporal Databases & GIS (2015–2018, *coursework completed, degree not conferred*)
 - ✍️ Notes & write-ups on [hgryoo.dev](https://hgryoo.dev)
-
----
-
-### 🧭 What I dig into
-
-**Database internals**
-Storage & buffer management · transactions, MVCC, locking · query processing · indexing (B-tree, multi-dimensional, ANN) · recovery & logging
-
-**Concurrency & systems performance**
-Multi-threaded engine design · lock contention analysis · CPU- and cache-level performance analysis · workload-driven micro-benchmarking
-
-**Spatial & spatio-temporal data**
-3D geometry processing · spatial indexing · indoor space modeling · OGC / IndoorGML standards
-
-**Open-source DBMS engineering**
-Build systems & dependency hygiene · regression test infrastructure · reproducible benchmarks · release & community workflow
-
-**Software engineering culture & process**
-Code review practices · branching & release strategies · developer experience inside long-lived C++ codebases · how teams sustain quality at scale
-
-<sub>*Mostly C++/C in the engine, Java/Python around the edges, plenty of SQL.*</sub>
 
 ---
 
 ### 📌 Selected open-source projects
 
 - **[CUBRID](https://github.com/CUBRID/cubrid)** — Open-source RDBMS built from the ground up in C/C++ — its own storage, transaction, and query layers, with built-in HA for production OLTP workloads.
+- **[cubrid-testkit](https://github.com/cubrid-systems/cubrid-testkit)** — A drop-in runner for CUBRID's functional tests that takes over the legacy runner's tasks one at a time.
+- **[cubrid-cluster-sandbox](https://github.com/cubrid-systems/cubrid-cluster-sandbox)** — Stands up a multi-node CUBRID cluster in containers and reproduces replication lag, split brain, and failback on demand.
+- **[cubrid-importdb](https://github.com/cubrid-systems/cubrid-importdb)** — An out-of-tree bulk reloader that makes the engine check foreign keys. Unofficial, not validated in production.
 
 ---
 
